@@ -1,8 +1,6 @@
-<<<<<<< HEAD
 Ansible
 efgyfgsgf
 hbdsfjv
-=======
 Docker
->>>>>>> manu
 jenkins
+cloud
